@@ -1,5 +1,6 @@
 -- Función auxiliar
 local map = vim.keymap
+local buffer_switcher = require("editor.buffer_switcher").setup()
 
 -- Cambiar la tecla líder (asegúrate de que esto esté también en init.lua antes de cargar plugins)
 vim.g.mapleader = " "
