@@ -14,7 +14,12 @@ node_modules/
 # Plugin auto-generados
 plugin/
 
+# Mac files
+*.DS_Store
+
 # Swap/backup (desactivados pero por seguridad)
 *.swp
 *.swo
 *~
+
+.env
