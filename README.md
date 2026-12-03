@@ -413,6 +413,10 @@ rm -rf ~/.local/share/nvim ~/.local/state/nvim ~/.cache/nvim
 nvim  # Reinstalls everything
 ```
 
+## Wiki
+
+<a href="https://deepwiki.com/aescutiadev/nvim_personalconfig"><img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki"></a>
+
 ## 📝 License
 
 GPL-3.0 License. See [LICENSE](LICENSE) for details.
