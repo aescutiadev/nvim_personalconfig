@@ -1,3 +1,5 @@
+local ts_lsp = require('editor.ts_lsp')
+
 ---@type vim.lsp.Config
 return {
   cmd = { 'vtsls', '--stdio' },
@@ -35,7 +37,11 @@ return {
     end
     -- project is standard TS, not deno
     -- We fallback to the current working directory if no project root is found
-    on_dir(project_root or vim.fn.getcwd())
+    local root = project_root or vim.fn.getcwd()
+    if ts_lsp.should_use_tsc(bufnr, root) then
+      return
+    end
+    on_dir(root)
   end,
   settings = {
     typescript = {
@@ -62,6 +68,7 @@ return {
     },
     vtsls = {
       enableMoveToFileCodeAction = true,
+      autoUseWorkspaceTsdk = true,
     },
   },
 }

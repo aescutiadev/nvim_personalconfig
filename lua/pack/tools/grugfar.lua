@@ -10,18 +10,21 @@ vim.pack.add({
 local function ensure_loaded()
   local grug_far = require("grug-far")
 
-  grug_far.setup({
+  -- setup() replaces the global options override instead of merging it, so
+  -- all options must be combined into a single call; otherwise the second
+  -- call would discard options like transient
+  local opts = {
     transient = true,
     icons = {},
-  })
+  }
 
   if vim.g.icons_enabled == false then
-    grug_far.setup({
-      icons = { enabled = false },
-      resultsSeparatorLineChar = "-",
-      spinnerStates = { "|", "\\", "-", "/" },
-    })
+    opts.icons = { enabled = false }
+    opts.resultsSeparatorLineChar = "-"
+    opts.spinnerStates = { "|", "\\", "-", "/" }
   end
+
+  grug_far.setup(opts)
 
   -- Neo-tree integration
   local ok, neo_tree = pcall(require, "neo-tree")

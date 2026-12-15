@@ -50,6 +50,8 @@
 --- If DENO ROOT is found, and it's longer than or equal to PROJECT ROOT, then this is a Deno file, and we abort.
 --- Otherwise, attach at PROJECT ROOT, or the cwd if not found.
 
+local ts_lsp = require('editor.ts_lsp')
+
 local bin_cache = {} ---@type table<string, string>
 
 --- Checks if the given tsc/tsgo cmd supports the "--lsp" arg.
@@ -126,6 +128,11 @@ return {
     -- project is standard TS, not deno
     -- We fallback to the current working directory if no project root is found
     local root = project_root or vim.fn.getcwd()
+
+    -- vtsls handles projects on TypeScript <= 6 or with an undetected version.
+    if not ts_lsp.should_use_tsc(bufnr, root) then
+      return
+    end
 
     if bin_cache[root] then
       return on_dir(root)
