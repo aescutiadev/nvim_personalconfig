@@ -3,6 +3,7 @@
 > A modern Neovim 0.12+ configuration built on the native `vim.pack` plugin manager, native LSP, blink.cmp, and domain-based plugin organization.
 
 ## ✨ Features
+
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/aescutiadev/nvim_personalconfig)
 
 - 🚀 **Native Plugin Manager**: Neovim 0.12 `vim.pack` with `nvim-pack-lock.json` and deferred setup via `lua/config/defer.lua`
@@ -571,6 +572,10 @@ nvim  # Reinstalls plugins via vim.pack and rebuilds hooks
 ```
 
 Note: this also removes Mason-installed binaries and Treesitter parsers, so you will need to reinstall them with `:Mason` and `:TSInstall` / the automatic parser installation.
+
+## Wiki
+
+<a href="https://deepwiki.com/aescutiadev/nvim_personalconfig"><img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki"></a>
 
 ## 📝 License
 
