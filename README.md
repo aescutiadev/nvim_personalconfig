@@ -19,7 +19,7 @@
 - 📝 **Git Integration**: [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) with inline blame, hunks, and diff actions
 - 🔑 **Keymap Discovery**: [which-key.nvim](https://github.com/folke/which-key.nvim) with helix preset
 - 📊 **Statusline**: [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim) with buffer position, diagnostics, git diff, and LSP status
-- 🤖 **AI Assistant**: [CopilotChat.nvim](https://github.com/CopilotC-Nvim/CopilotChat.nvim) with [MCPHub](https://github.com/ravitemer/mcphub.nvim) integration and a custom `nan` provider (OpenAI-compatible API via `IA_API_URL` / `IA_API_KEY`)
+- 🤖 **AI Assistant**: [CopilotChat.nvim](https://github.com/CopilotC-Nvim/CopilotChat.nvim) with [MCPHub](https://github.com/ravitemer/mcphub.nvim) integration and a custom `ia` provider (OpenAI-compatible API via `IA_API_URL` / `IA_API_KEY`)
 - 🦀 **Rust Support**: [rustaceanvim](https://github.com/mrcjkb/rustaceanvim) with rust-analyzer and [crates.nvim](https://github.com/saecki/crates.nvim) for `Cargo.toml`
 - 📄 **Big File Optimization**: Automatically disables expensive features for files larger than 1MB
 - 🔧 **Format on Save**: Toggle with `<leader>uf` (disabled by default)
@@ -84,11 +84,11 @@ TypeScript LSP selection is per buffer/project. The config checks the nearest `n
 
 ### AI Environment Variables
 
-The custom `nan` provider and the AI completion source read:
+The custom `ia` provider and the AI completion source read:
 
 ```bash
 export IA_API_KEY="your-api-key"
-export IA_API_URL="https://api.nan.builders/v1"
+export IA_API_URL="https://api/v1"
 ```
 
 `IA_API_URL` may be a base URL or a full `/chat/completions` endpoint. The repository's `.env` file is not loaded automatically by the configuration.
