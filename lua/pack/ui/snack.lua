@@ -150,7 +150,7 @@ end, { desc = "Prev buffer" })
 map("n", "<leader>/", function() Snacks.picker.grep({ exclude = excludeData }) end, { desc = "Grep" })
 map("n", "<leader>:", function() Snacks.picker.command_history() end, { desc = "Command History" })
 map("n", "<leader>n", function() Snacks.picker.notifications() end, { desc = "Notification History" })
-map("n", "<leader>e", function() Snacks.explorer() end, { desc = "File Explorer" })
+-- map("n", "<leader>e", function() Snacks.explorer() end, { desc = "File Explorer" })
 
 -- Find
 map("n", ",", function() Snacks.picker.files({ exclude = excludeData }) end, { desc = "Find Files" })
@@ -199,7 +199,7 @@ map("n", "<leader>sk", function() Snacks.picker.keymaps() end, { desc = "Keymaps
 map("n", "<leader>sl", function() Snacks.picker.loclist() end, { desc = "Location List" })
 map("n", "<leader>sm", function() Snacks.picker.marks() end, { desc = "Marks" })
 map("n", "<leader>sM", function() Snacks.picker.man() end, { desc = "Man Pages" })
-map("n", "<leader>sp", function() Snacks.picker.lazy() end, { desc = "Search for Plugin Spec" })
+-- map("n", "<leader>sp", function() Snacks.picker.lazy() end, { desc = "Search for Plugin Spec" })
 map("n", "<leader>sq", function() Snacks.picker.qflist() end, { desc = "Quickfix List" })
 map("n", "<leader>sR", function() Snacks.picker.resume() end, { desc = "Resume" })
 map("n", "<leader>su", function() Snacks.picker.undo() end, { desc = "Undo History" })

@@ -33,7 +33,7 @@ local servers = {
   "html",
   "cssls",
   "astro",
-  -- "vtsls",
+  "vtsls",
   -- "gopls",
   "taplo",
   "biome",
